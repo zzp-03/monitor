@@ -13,6 +13,7 @@ RUN pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple/
 # 复制项目代码
 COPY api_flask.py .
 COPY templates ./templates
+COPY static ./static
 
 # 暴露 8001 端口
 EXPOSE 8001
