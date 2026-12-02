@@ -1,3 +1,7 @@
 status.log
 *.log
 *.db
+__pycache__/
+*.pyc
+*.bak*
+*.log
