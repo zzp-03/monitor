@@ -358,4 +358,4 @@ def save_alert_to_db(alert_type, message):
 if __name__ == "__main__":
     PORT = int(os.environ.get('APP_PORT', 8001))
     # 生产环境强制关 debug，除非环境变量显式指定
-    app.run(host='0.0.0.0', port=PORT, debug=os.environ.get('FLASK_DEBUG') == '1')
+    app.run(host='127.0.0.1', port=PORT, debug=os.environ.get('FLASK_DEBUG') == '1')
